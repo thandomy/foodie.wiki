@@ -1,4 +1,4 @@
-Logical View
+#Logical View
 
 The logical architecture primarily supports the functional requirements—what the system should provide in
 terms of services to its users. The system is decomposed into a set of key abstractions, taken (mostly) from
